@@ -1,5 +1,8 @@
 # کارت استخراج مقاله — Xu et al. (MC-SDWSN)
 
+> **PDF متناظر در مخزن GitHub:** [papers/Xu_2019.pdf](papers/Xu_2019.pdf)
+
+
 ## ۱. مشخصات کتاب‌شناختی
 - **عنوان:** Software Defined Mission-Critical Wireless Sensor Network: Architecture and Edge Offloading Strategy
 - **نویسندگان:** Fangmin Xu, Huanyu Ye, Fan Yang, Chenglin Zhao

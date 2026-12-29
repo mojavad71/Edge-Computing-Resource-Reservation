@@ -1,5 +1,8 @@
 # کارت استخراج مقاله — Liwang & Wang (OATF)
 
+> **PDF متناظر در مخزن GitHub:** [papers/Liwang_OATF_2022.pdf](papers/Liwang_OATF_2022.pdf)
+
+
 ## ۱. مشخصات کتاب‌شناختی
 - **عنوان:** Overbook in Advance, Trade in Future: Computing Resource Provisioning in Hybrid Device-Edge-Cloud Networks
 - **نویسندگان:** Minghui Liwang, Xianbin Wang

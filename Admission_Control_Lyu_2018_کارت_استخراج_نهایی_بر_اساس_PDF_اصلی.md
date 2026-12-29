@@ -1,4 +1,7 @@
 # کارت استخراج علمی هشت‌بخشی
+
+> **PDF متناظر در مخزن GitHub:** [papers/Lyu_2018.pdf](papers/Lyu_2018.pdf)
+
 ## Energy-Efficient Admission of Delay-Sensitive Tasks for Mobile Edge Computing
 
 **نسخه بازبینی‌شده بر اساس PDF ارسالی کاربر و دستورالعمل جدید استاد**

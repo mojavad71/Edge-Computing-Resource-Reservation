@@ -1,4 +1,7 @@
 # کارت استخراج پتنت Cisco US11140096B2
+
+> **PDF متناظر در مخزن GitHub:** [papers/Cisco_US11140096B2.pdf](papers/Cisco_US11140096B2.pdf)
+
 ## Optimizing Fog Orchestration Through Edge Compute Resource Reservation
 
 > **مبنای استخراج:** فایل PDF بارگذاری‌شده `US11140096.pdf`، نسخه اعطاشده پتنت آمریکا US 11,140,096 B2، شامل ۲۴ صفحه PDF و ۹ صفحه نقشه/شکل پتنت.  

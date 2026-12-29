@@ -1,5 +1,8 @@
 # کارت استخراج مقاله GARA (1999)
 
+> **PDF متناظر در مخزن GitHub:** [papers/GARA_1999.pdf](papers/GARA_1999.pdf)
+
+
 ## 1. مشخصات کتاب‌شناختی
 
 - **عنوان:** A Distributed Resource Management Architecture that Supports Advance Reservations and Co-Allocation

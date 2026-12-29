@@ -1,4 +1,7 @@
 # کارت استخراج علمی هشت‌بخشی
+
+> **PDF متناظر در مخزن GitHub:** [papers/Toma_Chen_ECRTS_2013.pdf](papers/Toma_Chen_ECRTS_2013.pdf)
+
 ## Computation Offloading for Frame-Based Real-Time Tasks with Resource Reservation Servers
 
 **وضعیت استخراج:** بازنویسی بر اساس PDF اصلی بارگذاری‌شده (۱۰ صفحه).  

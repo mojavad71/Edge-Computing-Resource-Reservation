@@ -1,5 +1,8 @@
 # کارت استخراج علمی مقاله
 
+> **PDF متناظر در مخزن GitHub:** [papers/Ferrer_Adhoc_Edge_Admission_Control_2021.pdf](papers/Ferrer_Adhoc_Edge_Admission_Control_2021.pdf)
+
+
 ## مشخصات کتاب‌شناختی
 
 | مؤلفه | اطلاعات |

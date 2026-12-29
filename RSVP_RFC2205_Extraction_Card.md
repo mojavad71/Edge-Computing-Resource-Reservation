@@ -1,5 +1,8 @@
 # کارت استخراج منبع RSVP — RFC 2205 (1997)
 
+> **PDF متناظر در مخزن GitHub:** [papers/RSVP_RFC2205.pdf](papers/RSVP_RFC2205.pdf)
+
+
 ## 1. مشخصات کتاب‌شناختی
 
 - **عنوان:** Resource ReSerVation Protocol (RSVP) — Version 1 Functional Specification
