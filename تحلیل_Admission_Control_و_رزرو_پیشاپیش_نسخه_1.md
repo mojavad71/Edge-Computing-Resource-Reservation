@@ -2,7 +2,7 @@
 
 **نسخه:** 1.0  
 **تاریخ:** 2026-12-27  
-**وضعیت:** پیش‌نویس پژوهشی برای بررسی و تأیید استاد  
+**وضعیت:** نسخه ۱ در شاخه `main` مخزن `mojavad71/test` ثبت شده و برای بررسی استاد آماده است؛ تأیید نهایی استاد انجام نشده و SimPy آغاز نشده است.  
 **حوزه:** Fog/Edge Computing، Task Offloading، Resource Reservation و Deadline-aware Admission Control
 
 ---
